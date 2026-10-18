@@ -1,6 +1,6 @@
 # Java App Template
 
-A Gradle-based Java project template: Java 21, Gradle Wrapper 8.6, JUnit 5 + AssertJ + Mockito,
+A Gradle-based Java project template: Java 25, Gradle Wrapper 9.8.1, JUnit 6 + AssertJ + Mockito,
 `application` and `shadow` (fat JAR) plugins.
 
 The template works out of the box — there are no empty fields or stub values in it.
@@ -9,7 +9,7 @@ things for your own project, not about filling in blanks.
 
 ## Requirements
 
-- JDK 21 (Gradle can discover a compatible local toolchain)
+- JDK 25 (Gradle can discover a compatible local toolchain)
 
 ## Commands
 
@@ -33,7 +33,7 @@ package `com.serbekun.app`.
 | 2 | `build.gradle` | `group` | `com.serbekun` | your groupId, e.g. `com.example` |
 | 3 | `build.gradle` | `version` | `0.1.0-SNAPSHOT` | your initial version |
 | 4 | `build.gradle` | `application { mainClass }` | `com.serbekun.app.Main` | fully qualified name of your main class |
-| 5 | `build.gradle` | `JavaLanguageVersion.of(21)` | `21` | another JDK version, if needed |
+| 5 | `build.gradle` | `JavaLanguageVersion.of(25)` | `25` | another JDK version, if needed |
 | 6 | `src/main/java/com/serbekun/app/` | package directory | `com/serbekun/app` | directories matching your package |
 | 7 | `src/main/java/com/serbekun/app/Main.java` | `package` + `main` body | prints `Hello, world!` | your entry-point code |
 | 8 | `src/test/java/com/serbekun/app/` | package directory | `com/serbekun/app` | same package as in `main` |
